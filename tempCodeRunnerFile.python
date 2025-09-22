@@ -1,0 +1,16 @@
+from linkedlist import Node, LinkedList
+
+class ListNode:
+  def __init__(self, data, next = None):
+    self.data = data
+    self.next = next
+ 
+L = LinkedList()
+L.addfirst(1)
+L.addlast(2)
+L.addfirst(3)
+L.addfirst(4)
+L.addlast(5)
+ 
+for i in range(3):
+  print(L._head.next.data)
